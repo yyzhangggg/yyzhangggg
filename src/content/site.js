@@ -110,7 +110,7 @@ export const academic = {
   ],
   competitions: [
     { name: 'U&AI Camp 12', meta: 'SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', year: '2022 – 2023', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
-    { name: 'McGill Data Squad · Insurance Data Science Competition', meta: 'Personal Creative Approach Award · R · SQL · Python', year: '', href: 'https://github.com/yyzhangggg/yyzhangggg/tree/main/data-analysis/insurance%20textual%20data%20analytics' },
+    { name: 'Data Science Competition · Personal Creative Approach Award', meta: 'McGill Data Squad · insurance company data · R · SQL · Python', year: '', href: 'https://github.com/yyzhangggg/yyzhangggg/tree/main/data-analysis/insurance%20textual%20data%20analytics' },
     { name: 'ICPC Contest', meta: 'Probability modelling · problem solving · Linux', year: '2019', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
   ],
   certificates: [
