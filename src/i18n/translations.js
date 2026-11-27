@@ -34,6 +34,8 @@ const messages = [
   ['Code ↗', '代码 ↗', 'Code ↗'],
   ['Private repo', '私有仓库', 'Dépôt privé'],
   ['Bug Diary', 'Bug 日记', 'Carnet de la bête à bon Dieu'],
+  ['Who\'s allowed to edit this?', '谁有权改这个页面？', 'Qui a le droit de modifier ce site ?'],
+  ['The admin has their own account to upload text and edit images directly on the site. That means every edit has to verify who\'s making it, otherwise anyone could rewrite the page.', '管理员有自己的账户，可以直接在网站上上传文字、编辑图片。这就意味着每次修改都要验证操作者的身份，不然谁都可以改这个页面了。', 'L’administrateur a son propre compte pour publier du texte et modifier les images directement sur le site. Chaque modification doit donc vérifier qui la fait, sinon n’importe qui pourrait réécrire la page.'],
   ['Why won\'t it load in China?', '为什么在中国打不开？', 'Pourquoi le site ne charge-t-il pas en Chine ?'],
   ['I build everything from Canada, where Vercel and the usual tools just work. But this hiking club\'s site serves users in China, and none of that stack was reachable there. I had to move development to Tencent Cloud and host it on a new cloud server instead.', '我所有的开发都在加拿大，Vercel 这些工具在这边用得好好的。可这个徒步俱乐部的网站是给中国用户用的，这一套在那边全都用不了。我只好改用腾讯云开发，换了一个新的云服务器来托管。', 'Je développe tout depuis le Canada, où Vercel et les outils habituels fonctionnent sans problème. Mais le site de ce club de randonnée s’adresse à des utilisateurs en Chine, et rien de tout ça n’y était accessible. J’ai dû passer à Tencent Cloud et héberger le site sur un nouveau serveur cloud.'],
   ['Where did the last product go?', '最后一个商品去哪了？', 'Où est passé le dernier produit ?'],

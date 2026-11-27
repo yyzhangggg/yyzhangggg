@@ -82,6 +82,10 @@ export const built = [
     tech: 'Web · portfolio',
     desc: 'Portfolio site for architecture artwork.',
     live: '', code: '', todo: true,
+    short: 'Architecture Portfolio',
+    bugDiary: [
+      { q: 'Who\'s allowed to edit this?', a: 'The admin has their own account to upload text and edit images directly on the site. That means every edit has to verify who\'s making it, otherwise anyone could rewrite the page.' },
+    ],
   },
   {
     name: 'Hiking Club — International Events',
