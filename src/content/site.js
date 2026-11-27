@@ -109,7 +109,8 @@ export const academic = {
     { name: 'Research project', meta: 'lab / supervisor', year: '', href: '', todo: true },
   ],
   competitions: [
-    { name: 'Competition', meta: 'award', year: '', href: '', todo: true },
+    { name: 'U&AI Camp 12', meta: 'SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', year: '2022 – 2023' },
+    { name: 'ICPC Contest', meta: 'Probability modelling · problem solving · Linux', year: '2019' },
   ],
   certificates: [
     { name: 'Certificate', meta: 'issuer', year: '', href: '', todo: true },
