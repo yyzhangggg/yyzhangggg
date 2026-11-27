@@ -88,6 +88,10 @@ export const built = [
     tech: 'Web · events',
     desc: 'Website for a hiking club running international events.',
     live: '', code: '', todo: true,
+    short: 'Hiking Club',
+    bugDiary: [
+      { q: 'Why won\'t it load in China?', a: 'I build everything from Canada, where Vercel and the usual tools just work. But this hiking club\'s site serves users in China, and none of that stack was reachable there. I had to move development to Tencent Cloud and host it on a new cloud server instead.' },
+    ],
   },
   {
     name: 'TicBridge — Autofill Chrome Extension',
