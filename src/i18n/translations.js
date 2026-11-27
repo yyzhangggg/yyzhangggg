@@ -34,6 +34,8 @@ const messages = [
   ['Code ↗', '代码 ↗', 'Code ↗'],
   ['Private repo', '私有仓库', 'Dépôt privé'],
   ['Bug Diary', 'Bug 日记', 'Carnet de la bête à bon Dieu'],
+  ['Where did the last product go?', '最后一个商品去哪了？', 'Où est passé le dernier produit ?'],
+  ['The shop grid showed four products per row, but the bottom row before the next page only ever showed three. The last product kept vanishing. It turned out the layout wasn\'t responsive: the page didn\'t reflow its grid to fit the screen size, so the fourth item got cut off.', '商品列表一行显示四个，可每页最底下那一行永远只显示三个，最后一个商品总是消失。后来发现是兼容性问题：页面不会根据屏幕尺寸重新排列，不是响应式布局，所以第四个就被挤掉了。', 'La grille de la boutique affichait quatre produits par ligne, mais la dernière ligne avant la page suivante n’en montrait toujours que trois : le dernier disparaissait. En fait, la mise en page n’était pas responsive : la grille ne s’adaptait pas à la taille de l’écran, et le quatrième article était coupé.'],
   ['Two Google accounts, one key?', '两个 Google 账户，只有一把钥匙？', 'Deux comptes Google, une seule clé ?'],
   ['TicBridge keeps listening to a Google Drive and auto-downloads new images as soon as they appear. But it can only watch one Drive at a time: with two Google accounts, it can\'t monitor both. I haven\'t figured out why yet.', 'TicBridge 会持续监听一个 Google Drive，一有新图片就自动下载。可它一次只能盯一个：如果有两个 Google 账户，就没办法同时监控两个。问题出在哪，我还没找到。', 'TicBridge écoute en continu un Google Drive et télécharge automatiquement chaque nouvelle image. Mais il ne peut en surveiller qu’un à la fois : avec deux comptes Google, impossible de suivre les deux. Je n’ai pas encore trouvé pourquoi.'],
   ['Why can\'t my popup have round corners?', '为什么弹窗不能有圆角？', 'Pourquoi ma fenêtre ne peut-elle pas avoir de coins arrondis ?'],

@@ -72,6 +72,10 @@ export const built = [
     tech: 'Full-stack · in production',
     desc: 'Pet product DIY service and in-home pet shower booking platform.',
     live: '', code: '', todo: true,
+    short: 'Pet DIY',
+    bugDiary: [
+      { q: 'Where did the last product go?', a: 'The shop grid showed four products per row, but the bottom row before the next page only ever showed three. The last product kept vanishing. It turned out the layout wasn\'t responsive: the page didn\'t reflow its grid to fit the screen size, so the fourth item got cut off.' },
+    ],
   },
   {
     name: 'Architecture Art Portfolio',
