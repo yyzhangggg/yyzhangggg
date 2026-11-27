@@ -66,6 +66,12 @@ export const built = [
     desc: 'Pour les francophones du Québec — self-pay medical tests in Canada & the US that need no referral letter. Keyword search, filters, clinic policies.',
     live: 'https://ref-free-health.vercel.app/',
     code: '', codePrivate: true,
+    short: 'Ref-Free',
+    bugDiary: [
+      { q: 'Can you trust this clinic?', a: 'The goal is the fastest, cheapest path to a self-pay test when you have no referral letter: a US clinic for some people, a drive to Calgary or Ottawa for others. But there\'s no way to automatically verify each source, so every listing needs manual review, and trust is still the hardest part.' },
+      { q: 'Cheaper, or faster?', a: 'Illness doesn\'t wait. Mailing a sample and getting results back can take two weeks, but you might need an answer within seven days. Paying more buys speed, and that cost-versus-time trade-off is one I haven\'t been able to solve.' },
+      { q: 'A map, but no tickets?', a: 'I added a map to help plan the trip to a clinic, but I can\'t pull in flights or trains, so the most important part of the route is still left to the user.' },
+    ],
   },
   {
     name: 'Pet DIY Products & In-Home Pet Shower',
