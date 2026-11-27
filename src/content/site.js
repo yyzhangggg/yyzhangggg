@@ -60,7 +60,7 @@ export const built = [
       { q: 'Whose gift card is it?', a: 'A gift card can go to someone with no account. Where does the balance live, and how does each purchase draw it down correctly? I had to design ownership and redemption from scratch.' },
       { q: 'When do we need the house number?', a: 'My stakeholder works in real estate, so I explained progress the way you\'d build a house. The domain name? That\'s the house number: you only put it up once the building is ready to receive visitors.', story: true },
       { q: 'Why start with the skeleton?', a: 'Why the database and backend before anything you can see? Because first you decide what you\'re building: a skyscraper, a family home or a small villa. Each needs a different frame. You can\'t start with the furnishings and paint.', story: true },
-      { q: 'Rainforest or chalet?', a: 'The client wanted to model the brand on an Australian one with a tropical-rainforest look, which makes sense in a hot climate. But this is a local business in Montréal: cold, and culturally French. I proposed the warmth of a chalet and a winter snow cabin, with a French aesthetic, to fit the people actually booking.', story: true },
+      { q: 'Rainforest or chalet?', a: 'The client wanted to model the brand on an Australian one with a tropical-rainforest look, which makes sense in a hot climate. But this is a local business in Montréal: cold, and culturally French. I proposed the warmth of a chalet and a winter snow cabin, with a French aesthetic, to fit the people actually booking. The client loved a green base, so I kept it, and added warm gold tones to balance it and make the site feel more cozy and relaxing.', story: true },
     ],
   },
   {
