@@ -13,7 +13,7 @@ const REDNOTE_PROFILE = 'https://xhslink.com/m/88ViesB2Tzd'
 
 /* ── Social accounts (shared) ─────────────────────────────────────────────── */
 export const social = {
-  linkedin:   { icon: 'fab fa-linkedin-in', label: 'LinkedIn',  handle: 'yanying-zhang',   href: 'https://www.linkedin.com/in/yanying-zhang-a61943232' },
+  linkedin:   { icon: 'fab fa-linkedin-in', label: 'LinkedIn',  handle: 'yanying-zhang',   href: 'https://www.linkedin.com/in/yanying-zhang/' },
   github:     { icon: 'fab fa-github',      label: 'GitHub',    handle: 'yyzhangggg',      href: 'https://github.com/yyzhangggg' },
   email:      { icon: 'fas fa-envelope',    label: 'Email',     handle: 'product_sup_wYY@hotmail.com', href: 'mailto:product_sup_wYY@hotmail.com' },
   youtube:    { icon: 'fab fa-youtube',     label: 'YouTube',   handle: 'ML management',   href: 'https://www.youtube.com/playlist?list=PLYagk9yzUzrhY7xTVLS5Tm5vgrJXKyDO5' },
@@ -109,8 +109,8 @@ export const academic = {
     { name: 'Research project', meta: 'lab / supervisor', year: '', href: '', todo: true },
   ],
   competitions: [
-    { name: 'U&AI Camp 12', meta: 'SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', year: '2022 – 2023' },
-    { name: 'ICPC Contest', meta: 'Probability modelling · problem solving · Linux', year: '2019' },
+    { name: 'U&AI Camp 12', meta: 'SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', year: '2022 – 2023', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
+    { name: 'ICPC Contest', meta: 'Probability modelling · problem solving · Linux', year: '2019', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
   ],
   certificates: [
     { name: 'Certificate', meta: 'issuer', year: '', href: '', todo: true },
