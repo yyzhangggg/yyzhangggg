@@ -149,8 +149,9 @@
 
 .pg a.idx-row { border-bottom: 1px solid var(--line); }
 
-/* Code rows have no arrow column */
+/* Code rows have no arrow column; tech stack sits flush right */
 .idx-row-link { grid-template-columns: 52px minmax(0, 1fr) minmax(0, 0.8fr); }
+.idx-row-link .idx-meta { justify-self: end; text-align: right; }
 
 .idx-row-link:hover,
 .idx-row-link:focus-visible {
@@ -382,7 +383,7 @@
   .idx-main { padding: 0 16px 48px; }
   .idx-row { grid-template-columns: 32px minmax(0, 1fr) 20px; gap: 10px; }
   .idx-row-link { grid-template-columns: 32px minmax(0, 1fr); }
-  .idx-row-link .idx-meta { grid-column: 2; grid-row: 2; white-space: normal; }
+  .idx-row-link .idx-meta { grid-column: 2; grid-row: 2; white-space: normal; justify-self: start; text-align: left; }
   .idx-row-built { grid-template-columns: 32px minmax(0, 1fr); }
   .idx-row-built .idx-actions { grid-column: 2; justify-content: flex-start; }
   .idx-name { font-size: 16px; }
