@@ -25,7 +25,7 @@ const messages = [
   ['Research', '研究', 'Recherche'],
   ['Competitions', '竞赛', 'Concours'],
   ['Certificates', '证书', 'Certificats'],
-  ['ML on YouTube', 'YouTube 机器学习分享', 'Apprentissage automatique sur YouTube'],
+  ['ML Management Illustration (YouTube)', '机器学习管理讲解（YouTube）', 'Explication de la gestion du ML (YouTube)'],
   ['painting · mixed media · writing', '绘画 · 综合媒介 · 写作', 'peinture · techniques mixtes · écriture'],
   ['portrait · couple sessions', '人像 · 双人约拍', 'portraits · séances en duo'],
   ['friends & their pages', '朋友和他们的主页', 'mes proches et leurs pages'],

@@ -198,7 +198,7 @@ export default function Home() {
             <AcademicBlock title={t("Research")} items={academic.research} />
             <AcademicBlock title={t("Competitions")} items={academic.competitions} />
             <AcademicBlock title={t("Certificates")} items={academic.certificates} />
-            <AcademicBlock title={t("ML on YouTube")} items={academic.videos} />
+            <AcademicBlock title={t("ML Management Illustration (YouTube)")} items={academic.videos} />
           </div>
         </section>
 
