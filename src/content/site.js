@@ -37,7 +37,7 @@ export const pageSocials = {
   art:         ['artIg', 'email'],
   photography: ['photoIg', 'photoXhs'],
   network:     ['linkedin', 'github', 'rednote', 'email'],
-  market:      ['sweaterIg', 'rednote', 'wechat', 'email'],
+  market:      ['sweaterIg', 'rednote', 'email'],
 }
 
 /* ── I. Built — websites & demos ──────────────────────────────────────────── */
@@ -106,7 +106,7 @@ export const academic = {
     { name: 'Marianopolis College', meta: 'Health Science & Pure and Applied Mathematics', year: '2018 – 2019' },
   ],
   research: [
-    { name: 'Research project', meta: 'lab / supervisor', year: '', href: '', todo: true },
+    { name: 'Music Therapy', meta: 'CNN facial emotion classification → AI-generated MIDI music to help regulate mood', year: '' },
   ],
   competitions: [
     { name: 'U&AI Camp 12', meta: 'SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', year: '2022 – 2023', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
