@@ -157,7 +157,7 @@ export default function Home() {
           <p className="idx-kicker">{t("Index — Montréal, QC")}</p>
           <h1>Yanying Zhang</h1>
           <p className="idx-sub">
-            {t("Full-stack developer · ML / AI · data science — and a photographer, painter & story teller on the side.")}
+            {t("Full-stack developer · AI engineer — and a photographer, painter & story teller on the side.")}
           </p>
           <nav className="idx-jump" aria-label={t("Sections")}>
             <a href="#built" onClick={scrollTo('built')}>I. {t("Built")}</a>

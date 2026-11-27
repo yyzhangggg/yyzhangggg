@@ -6,7 +6,7 @@ const messages = [
   ['Network', '好友', 'Réseau'],
   ['Art Gallery', '艺术画廊', 'Galerie d’art'],
   ['Index — Montréal, QC', '首页 · 加拿大蒙特利尔', 'Accueil · Montréal, QC'],
-  ['Full-stack developer · ML / AI · data science — and a photographer, painter & story teller on the side.', '全栈开发者，专注机器学习、人工智能和数据科学。业余拍照、画画，也写故事。', 'Développeuse full stack · apprentissage automatique, IA et science des données. Aussi photographe, peintre et conteuse à mes heures.'],
+  ['Full-stack developer · AI engineer — and a photographer, painter & story teller on the side.', '全栈开发者 · AI 工程师。业余拍照、画画，也写故事。', 'Développeuse full stack · ingénieure IA. Aussi photographe, peintre et conteuse à mes heures.'],
   ['Sections', '页面目录', 'Sections'],
   ['Built', '作品', 'Réalisations'],
   ['Code', '代码', 'Code'],
