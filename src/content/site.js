@@ -94,6 +94,7 @@ export const built = [
     short: 'TicBridge',
     bugDiary: [
       { q: 'Why can\'t my popup have round corners?', a: 'Many sites only allow an extension to show a plain square box, and I found it really ugly. To get four rounded corners I had to wrap it in a mask, which turned it into a small window you can close instead of a simple extension popup.' },
+      { q: 'Two Google accounts, one key?', a: 'The Google Drive API only lets me authorize one account at a time. If you use two Google accounts, it can\'t reach across both, so it only tracks one. Still working on this one.' },
     ],
   },
 ]

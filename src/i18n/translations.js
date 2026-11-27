@@ -34,6 +34,8 @@ const messages = [
   ['Code ↗', '代码 ↗', 'Code ↗'],
   ['Private repo', '私有仓库', 'Dépôt privé'],
   ['Bug Diary', 'Bug 日记', 'Carnet de la bête à bon Dieu'],
+  ['Two Google accounts, one key?', '两个 Google 账户，只有一把钥匙？', 'Deux comptes Google, une seule clé ?'],
+  ['The Google Drive API only lets me authorize one account at a time. If you use two Google accounts, it can\'t reach across both, so it only tracks one. Still working on this one.', 'Google Drive API 一次只能授权一个账户。如果你有两个 Google 账户，它没办法同时跨两个调用，只能追踪其中一个。这个问题我还在解决。', 'L’API Google Drive ne me laisse autoriser qu’un compte à la fois. Si vous utilisez deux comptes Google, elle ne peut pas accéder aux deux : elle n’en suit qu’un. Je cherche encore la solution.'],
   ['Why can\'t my popup have round corners?', '为什么弹窗不能有圆角？', 'Pourquoi ma fenêtre ne peut-elle pas avoir de coins arrondis ?'],
   ['Many sites only allow an extension to show a plain square box, and I found it really ugly. To get four rounded corners I had to wrap it in a mask, which turned it into a small window you can close instead of a simple extension popup.', '很多网站只允许插件显示一个直角的方框，我觉得特别丑。为了让四个角都变成圆角，我只能在外面套一层遮罩，结果它就变成了一个可以关掉的小窗口，而不再是一个简单的插件弹窗。', 'Beaucoup de sites n’autorisent qu’un simple cadre carré pour une extension, et je le trouvais vraiment laid. Pour arrondir les quatre coins, j’ai dû l’envelopper dans un masque : c’est devenu une petite fenêtre qu’on peut fermer, plutôt qu’une simple extension.'],
   ['Close', '关闭', 'Fermer'],
