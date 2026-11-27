@@ -409,6 +409,7 @@
   background: rgba(15, 18, 22, 0.5);
   box-shadow: none;
   cursor: pointer;
+  overflow: visible;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 .pg .bug-trigger:hover, .pg .bug-trigger:focus-visible { transform: rotate(-12deg) scale(1.08); border-color: #c41e3a; }
@@ -543,6 +544,33 @@
   .bug-modal .bug-card { height: 220px; }
   .bug-q { font-size: 19px; }
 }
+/* ladybug crawls away on open, comes back and flutters on close */
+.bug-icon { display: inline-block; }
+.bug-icon.is-leaving { animation: bug-crawl-away 0.7s ease-in forwards; }
+.bug-icon.is-away { opacity: 0; }
+.bug-icon.is-returning { animation: bug-come-back 1s ease-out; }
+@keyframes bug-crawl-away {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  20%  { transform: translate(3px, -1px) rotate(25deg); }
+  40%  { transform: translate(10px, -5px) rotate(15deg); }
+  60%  { transform: translate(18px, -9px) rotate(32deg); opacity: 0.85; }
+  80%  { transform: translate(27px, -14px) rotate(20deg); opacity: 0.4; }
+  100% { transform: translate(36px, -19px) rotate(30deg); opacity: 0; }
+}
+@keyframes bug-come-back {
+  0%   { transform: translate(36px, -19px) rotate(210deg); opacity: 0; }
+  35%  { transform: translate(18px, -9px) rotate(200deg); opacity: 0.7; }
+  60%  { transform: translate(0, 0) rotate(360deg); opacity: 1; }
+  /* wing flutter */
+  66%  { transform: scale(1.15, 0.85); }
+  72%  { transform: scale(0.85, 1.12); }
+  78%  { transform: scale(1.12, 0.88); }
+  84%  { transform: scale(0.9, 1.08); }
+  92%  { transform: scale(1.04, 0.97); }
+  100% { transform: none; opacity: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .bug-face { transition: none; }
+  .bug-icon.is-leaving, .bug-icon.is-returning { animation: none; }
 }
