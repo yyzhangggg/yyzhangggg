@@ -114,7 +114,11 @@ export const academic = {
     { name: 'ICPC Contest', meta: 'Probability modelling · problem solving · Linux', year: '2019', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
   ],
   certificates: [
-    { name: 'Certificate', meta: 'issuer', year: '', href: '', todo: true },
+    { name: 'Human Factors in AI', meta: 'Duke University · Medical Ethics & AI Ethics', year: 'Jun 2026' },
+    { name: 'Managing Machine Learning Projects', meta: 'Duke University · Business Impact & Project Management', year: 'Jun 2026' },
+    { name: 'Machine Learning Foundations for Product Managers', meta: 'Duke University', year: 'May 2026' },
+    { name: 'Pain Management: The Role of Pain Psychology', meta: 'Stanford Medicine · 1.0 AMA PRA Category 1 Credit', year: 'Jan 2026' },
+    { name: 'Foundations: Data, Data, Everywhere', meta: 'Google · Coursera · Excel & SQL', year: 'Jan 2026', href: 'https://coursera.org/verify/64C2GUP15O3O' },
   ],
   videos: [
     { name: 'ML management walkthrough', meta: 'YouTube playlist', year: '', href: 'https://www.youtube.com/playlist?list=PLYagk9yzUzrhY7xTVLS5Tm5vgrJXKyDO5' },
