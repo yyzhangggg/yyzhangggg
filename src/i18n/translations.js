@@ -158,6 +158,8 @@ const messages = [
   ['lab / supervisor', '实验室 / 导师', 'laboratoire / direction'],
   ['Competition', '竞赛', 'Concours'],
   ['award', '奖项', 'prix'],
+  ['McGill Data Squad · Insurance Data Science Competition', 'McGill Data Squad · 保险公司数据科学竞赛', 'McGill Data Squad · Compétition de science des données en assurance'],
+  ['Personal Creative Approach Award · R · SQL · Python', '个人创意方法奖 · R · SQL · Python', 'Prix de l’approche créative personnelle · R · SQL · Python'],
   ['SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', 'SeeMap：减少海洋污染、建设可持续城市 · 开源地图', 'SeeMap : réduire la pollution marine et bâtir une ville durable · cartographie open source'],
   ['Probability modelling · problem solving · Linux', '概率建模 · 解题 · Linux', 'Modélisation probabiliste · résolution de problèmes · Linux'],
   ['Certificate', '证书', 'Certificat'],
