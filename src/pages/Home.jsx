@@ -108,7 +108,6 @@ function CodeRow({ n, p }) {
         <span className="idx-n">{pad(n)}</span>
         <span className="idx-name">{t(p.name)}</span>
         <span className="idx-meta">{t(p.tech)}</span>
-        <span className="idx-arrow" aria-hidden="true">↗</span>
       </a>
     </li>
   )
