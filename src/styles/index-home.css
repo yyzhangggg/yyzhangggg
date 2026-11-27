@@ -532,6 +532,15 @@
   font-size: 11px;
   color: #9db49a;
 }
+.bug-tag {
+  margin-left: 8px;
+  padding: 2px 7px;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #0f1216;
+  background: #9db49a;
+  border-radius: 999px;
+}
 .bug-q {
   font-family: 'Instrument Serif', 'Times New Roman', serif;
   font-size: 22px;

@@ -89,7 +89,7 @@ export default function BugDiary({ project, entries }) {
                     onClick={() => toggle(i)}
                   >
                     <span className="bug-face bug-front">
-                      <span className="bug-num">{String(i + 1).padStart(2, '0')}</span>
+                      <span className="bug-num">{String(i + 1).padStart(2, '0')}{e.story && <span className="bug-tag">{t('Fun story')}</span>}</span>
                       <span className="bug-q">{t(e.q)}</span>
                     </span>
                     <span className="bug-face bug-back">{t(e.a)}</span>
