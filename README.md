@@ -101,7 +101,7 @@ Built with **React + Vite**, deployed on Vercel. Sections include:
 <img src="docs/assets/sakura-divider.svg" alt="" width="100%"/>
 
 ## Contact
-**LinkedIn:** [linkedin.com/in/yanying-zhang-a61943232](https://www.linkedin.com/in/yanying-zhang-a61943232)  
+**LinkedIn:** [linkedin.com/in/yanying-zhang](https://www.linkedin.com/in/yanying-zhang/)  
 
 <div align="center">
 
