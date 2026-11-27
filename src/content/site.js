@@ -24,7 +24,7 @@ export const social = {
 
   // art
   rednote:    { icon: 'fas fa-pen-nib',     label: '小红书 RedNote', handle: 'yanying',     href: REDNOTE_PROFILE },
-  artIg:      { icon: 'fab fa-instagram',   label: 'Instagram · Seven Grandma Made Seven', handle: '@7grandma.made7', href: 'https://www.instagram.com/7grandma.made7/' },
+  artIg:      { icon: 'fab fa-instagram',   label: '@7grandma.made7', href: 'https://www.instagram.com/7grandma.made7/' },
 
   // market
   sweaterIg:  { icon: 'fab fa-instagram',   label: 'Instagram · Knitwear', handle: '@7grandma.made7', href: 'https://www.instagram.com/7grandma.made7/' },
