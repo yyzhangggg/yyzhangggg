@@ -75,10 +75,8 @@ export default function Photography() {
           padding: 6rem clamp(16px, 4vw, 48px) 4rem;
         }
         .photo-panel {
-          border: 1px solid #dedede;
-          border-radius: 20px;
+          border: 0;
           background: #fff;
-          box-shadow: 0 12px 30px #0000000f;
         }
         .mp-header, .mp-section {
           padding: clamp(16px, 4vw, 42px);
@@ -108,7 +106,6 @@ export default function Photography() {
           grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
           grid-template-areas: 'copy images';
         }
-        .photo-series-card:hover, .photo-series-card:focus-within { border-color: #545454; }
         .photo-series-images {
           grid-area: images;
           position: relative;
@@ -127,8 +124,9 @@ export default function Photography() {
           flex: 0 0 100%;
           min-width: 0;
           width: 100%;
-          height: clamp(180px, 25vw, 320px);
-          object-fit: cover;
+          height: clamp(220px, 32vw, 420px);
+          object-fit: contain;
+          background: #fff;
         }
         .photo-series-images button {
           position: absolute;
