@@ -16,7 +16,7 @@ export const social = {
   linkedin:   { icon: 'fab fa-linkedin-in', label: 'LinkedIn',  handle: 'yanying-zhang',   href: 'https://www.linkedin.com/in/yanying-zhang-a61943232' },
   github:     { icon: 'fab fa-github',      label: 'GitHub',    handle: 'yyzhangggg',      href: 'https://github.com/yyzhangggg' },
   email:      { icon: 'fas fa-envelope',    label: 'Email',     handle: 'product_sup_wYY@hotmail.com', href: 'mailto:product_sup_wYY@hotmail.com' },
-  youtube:    { icon: 'fab fa-youtube',     label: 'YouTube',   handle: 'ML projects',     href: '', todo: true },
+  youtube:    { icon: 'fab fa-youtube',     label: 'YouTube',   handle: 'ML management',   href: 'https://www.youtube.com/playlist?list=PLYagk9yzUzrhY7xTVLS5Tm5vgrJXKyDO5' },
 
   // photography
   photoIg:    { icon: 'fab fa-instagram',   label: 'Instagram', handle: '@dumpmylibrary',  href: 'https://www.instagram.com/dumpmylibrary/' },
@@ -33,7 +33,7 @@ export const social = {
 
 /** Which accounts show on which page */
 export const pageSocials = {
-  home:        ['linkedin', 'github', 'email'],
+  home:        ['linkedin', 'github', 'youtube', 'email'],
   art:         ['artIg', 'email'],
   photography: ['photoIg', 'photoXhs'],
   network:     ['linkedin', 'github', 'rednote', 'email'],
@@ -115,7 +115,7 @@ export const academic = {
     { name: 'Certificate', meta: 'issuer', year: '', href: '', todo: true },
   ],
   videos: [
-    { name: 'ML project walkthrough', meta: 'YouTube', year: '', href: '', todo: true },
+    { name: 'ML management walkthrough', meta: 'YouTube playlist', year: '', href: 'https://www.youtube.com/playlist?list=PLYagk9yzUzrhY7xTVLS5Tm5vgrJXKyDO5' },
   ],
 }
 

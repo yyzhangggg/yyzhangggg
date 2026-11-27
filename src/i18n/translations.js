@@ -160,6 +160,8 @@ const messages = [
   ['award', '奖项', 'prix'],
   ['Certificate', '证书', 'Certificat'],
   ['issuer', '颁发机构', 'organisme émetteur'],
+  ['ML management walkthrough', '机器学习管理讲解', 'Présentation de la gestion de l’apprentissage automatique'],
+  ['YouTube playlist', 'YouTube 播放列表', 'Playlist YouTube'],
   ['ML project walkthrough', '机器学习项目讲解', 'Présentation d’un projet d’apprentissage automatique'],
   ['Character Study: Kento Saku', '人物小传：Kento Saku', 'Étude de personnage : Kento Saku'],
   ['Slice of Life · Fiction', '日常片段 · 虚构', 'Tranche de vie · Fiction'],
