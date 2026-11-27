@@ -8,7 +8,7 @@
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
-const GH = 'https://github.com/yyzhangggg/my_website/tree/main'
+const GH = 'https://github.com/yyzhangggg/yyzhangggg/tree/main'
 const REDNOTE_PROFILE = 'https://xhslink.com/m/88ViesB2Tzd'
 
 /* ── Social accounts (shared) ─────────────────────────────────────────────── */
