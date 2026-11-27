@@ -45,9 +45,20 @@ export const built = [
   {
     name: 'ValleyRain — Mobile Massage Booking',
     tech: 'React 19 · TypeScript · Django 5 · PostgreSQL · Stripe',
-    desc: 'Bilingual (EN/FR) booking platform for in-home massage in Greater Montréal — online booking, Stripe payments, gift cards, passwordless auth, admin dashboard.',
+    desc: 'Bilingual (EN/FR) booking platform for in-home massage in Greater Montréal — online booking, Stripe payments, gift cards, guest checkout & customer accounts, admin dashboard.',
     live: 'https://in-home-massage.vercel.app/#/',
     code: '', codePrivate: true,
+    short: 'ValleyRain',
+    bugDiary: [
+      { q: 'Why won\'t refunds refund?', a: 'Taking payments in Stripe\'s sandbox was easy. Getting money back out cleanly was not, so I had to dig into how refunds actually flow through Stripe.' },
+      { q: 'Who\'s free at 4 pm?', a: 'Book a therapist 1–3 pm and they\'re blocked until 6 pm: packing up, travelling and recovering add another 3 hours. Booking goes service → location → therapist, so availability is recomputed live from the database — who\'s free, who isn\'t, and from when. The hardest logic in the project.' },
+      { q: 'Guest or account?', a: 'Guests can book without signing up; registered customers get an account and their booking history. Two paths that have to land in the same place.' },
+      { q: 'Plain-text passwords?!', a: 'Never. Building accounts taught me passwords must be hashed, not stored as-is — one leak and everything is exposed.' },
+      { q: 'Forgot "forgot password"', a: 'Password reset and recovery weren\'t in my original design at all. I added them later — my first time building that flow.' },
+      { q: 'Who can see what?', a: 'Guest, customer, therapist, admin, developer: five roles, each with different permissions in the app and in GCP. Getting the access layers right took a long time to research.' },
+      { q: 'Where did my $200 go?', a: 'The trial phase burned through the entire $200 GCP free credit before launch. Cloud costs are real, even in testing.' },
+      { q: 'Whose gift card is it?', a: 'A gift card can go to someone with no account. Where does the balance live, and how does each purchase draw it down correctly? I had to design ownership and redemption from scratch.' },
+    ],
   },
   {
     name: 'Ref-Free Health Test Finder',

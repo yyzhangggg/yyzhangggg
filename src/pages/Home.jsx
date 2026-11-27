@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import { built, code, academic } from '../content/site'
 import WorldBackground from '../components/WorldBackground'
 import SocialLinks from '../components/SocialLinks'
+import BugDiary from '../components/BugDiary'
 import '../styles/pages.css'
 import '../styles/index-home.css'
 
@@ -91,6 +92,7 @@ function BuiltRow({ n, p }) {
         {p.live && <a className="idx-chip" href={p.live} target="_blank" rel="noreferrer">{t("Demo ↗")}</a>}
         {p.code && <a className="idx-chip" href={p.code} target="_blank" rel="noreferrer">{t("Code ↗")}</a>}
         {!p.code && p.codePrivate && <span className="idx-chip is-muted">{t("Private repo")}</span>}
+        {p.bugDiary?.length > 0 && <BugDiary project={p.short || p.name} entries={p.bugDiary} />}
         {p.todo && <Tbd />}
       </div>
     </li>
