@@ -91,6 +91,10 @@ export const built = [
     desc: 'Pulls the latest uploads from Google Drive, merges video chunks and autofills creator portals (TikTok, Rednote, Bilibili) — the final "Post" stays manual.',
     live: '',
     code: 'https://github.com/yyzhangggg/TicBridge',
+    short: 'TicBridge',
+    bugDiary: [
+      { q: 'Why can\'t my popup have round corners?', a: 'Many sites only allow an extension to show a plain square box, and I found it really ugly. To get four rounded corners I had to wrap it in a mask, which turned it into a small window you can close instead of a simple extension popup.' },
+    ],
   },
 ]
 

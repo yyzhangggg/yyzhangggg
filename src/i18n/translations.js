@@ -34,6 +34,8 @@ const messages = [
   ['Code ↗', '代码 ↗', 'Code ↗'],
   ['Private repo', '私有仓库', 'Dépôt privé'],
   ['Bug Diary', 'Bug 日记', 'Carnet de la bête à bon Dieu'],
+  ['Why can\'t my popup have round corners?', '为什么弹窗不能有圆角？', 'Pourquoi ma fenêtre ne peut-elle pas avoir de coins arrondis ?'],
+  ['Many sites only allow an extension to show a plain square box, and I found it really ugly. To get four rounded corners I had to wrap it in a mask, which turned it into a small window you can close instead of a simple extension popup.', '很多网站只允许插件显示一个直角的方框，我觉得特别丑。为了让四个角都变成圆角，我只能在外面套一层遮罩，结果它就变成了一个可以关掉的小窗口，而不再是一个简单的插件弹窗。', 'Beaucoup de sites n’autorisent qu’un simple cadre carré pour une extension, et je le trouvais vraiment laid. Pour arrondir les quatre coins, j’ai dû l’envelopper dans un masque : c’est devenu une petite fenêtre qu’on peut fermer, plutôt qu’une simple extension.'],
   ['Close', '关闭', 'Fermer'],
   ['Tap a card to flip it.', '点卡片翻面。', 'Touchez une carte pour la retourner.'],
   ['Why won\'t refunds refund?', '为什么退款退不了？', 'Pourquoi les remboursements ne remboursent pas ?'],
