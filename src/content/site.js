@@ -27,7 +27,7 @@ export const social = {
   artIg:      { icon: 'fab fa-instagram',   label: '@7grandma.made7', href: 'https://www.instagram.com/7grandma.made7/' },
 
   // market
-  sweaterIg:  { icon: 'fab fa-instagram',   label: 'Instagram · Knitwear', handle: '@7grandma.made7', href: 'https://www.instagram.com/7grandma.made7/' },
+  sweaterIg:  { icon: 'fab fa-instagram',   label: '@7grandma.made7', href: 'https://www.instagram.com/7grandma.made7/' },
   wechat:     { icon: 'fab fa-weixin',      label: 'WeChat',    handle: 'ID TBD',          href: '', todo: true },
 }
 
