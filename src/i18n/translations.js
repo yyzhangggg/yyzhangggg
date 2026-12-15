@@ -78,6 +78,7 @@ const messages = [
   ['TBD', '待定', 'À venir'],
   ['Visitor count', '访客数', 'Nombre de visites'],
   ['Email', '邮箱', 'Courriel'],
+  ['Resume', '简历', 'CV'],
   ['Instagram · Art', 'Instagram · 艺术', 'Instagram · Art'],
   ['art account', '艺术账号', 'compte artistique'],
   ['Link coming soon', '链接即将发布', 'Lien à venir'],

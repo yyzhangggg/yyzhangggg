@@ -13,6 +13,7 @@ export default function SocialLinks({ page, className = '', showHandle = true })
       {keys.map((k) => {
         const s = social[k]
         if (!s) return null
+        const chip = `social-chip${s.showLabel ? ' has-label' : ''}`
         const body = (
           <>
             <i className={s.icon} aria-hidden="true" />
@@ -24,9 +25,9 @@ export default function SocialLinks({ page, className = '', showHandle = true })
         return (
           <li key={k}>
             {s.href ? (
-              <a className="social-chip" href={s.href} target="_blank" rel="noreferrer">{body}</a>
+              <a className={chip} href={s.href} target="_blank" rel="noreferrer">{body}</a>
             ) : (
-              <span className="social-chip is-todo" title={t("Link coming soon")}>{body}</span>
+              <span className={`${chip} is-todo`} title={t("Link coming soon")}>{body}</span>
             )}
           </li>
         )

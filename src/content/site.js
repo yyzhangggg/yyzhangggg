@@ -18,6 +18,9 @@ export const social = {
   email:      { icon: 'fas fa-envelope',    label: 'Email',     handle: 'product_sup_wYY@hotmail.com', href: 'mailto:product_sup_wYY@hotmail.com' },
   youtube:    { icon: 'fab fa-youtube',     label: 'YouTube',   handle: 'ML management',   href: 'https://www.youtube.com/playlist?list=PLYagk9yzUzrhY7xTVLS5Tm5vgrJXKyDO5' },
 
+  // Put the PDF in public/, set href to '/Yanying_Zhang_Resume.pdf' and delete `todo`
+  resume:     { icon: 'fas fa-file-lines',  label: 'Resume', href: '', todo: true, showLabel: true },
+
   // photography
   photoIg:    { icon: 'fab fa-instagram',   label: 'Instagram', handle: '@dumpmylibrary',  href: 'https://www.instagram.com/dumpmylibrary/' },
   photoXhs:   { icon: 'fas fa-camera-retro', label: 'RedNote', href: REDNOTE_PROFILE },
@@ -33,7 +36,7 @@ export const social = {
 
 /** Which accounts show on which page */
 export const pageSocials = {
-  home:        ['linkedin', 'github', 'email'],
+  home:        ['linkedin', 'resume', 'github', 'email'],
   art:         ['artIg', 'email'],
   photography: ['photoIg', 'photoXhs'],
   network:     ['linkedin', 'github', 'rednote', 'email'],

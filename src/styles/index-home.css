@@ -98,6 +98,7 @@
 }
 
 .idx-social .social-label { display: none; }
+.idx-social .has-label .social-label { display: inline; }
 .idx-social .social-chip:not(.is-todo):hover { color: var(--white); border-color: var(--cherry); }
 
 /* ── Chapters ── */
