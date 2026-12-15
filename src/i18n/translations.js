@@ -209,7 +209,7 @@ const messages = [
   ['Music Therapy · Lab Research Volunteer', '音乐疗愈 · 实验室研究志愿者', 'Musicothérapie · Bénévole en recherche'],
   ['Supervised by Prof. Joseph Vybihal, McGill CS · 3-person team · CNN facial emotion classification → AI-generated MIDI music to help regulate mood', '指导教授：Joseph Vybihal（McGill 计算机系）· 三人小组 · CNN 面部情绪识别 → AI 生成 MIDI 音乐，帮助调节情绪', 'Sous la supervision du Pr Joseph Vybihal, informatique McGill · équipe de 3 · classification des émotions faciales par CNN → musique MIDI générée par IA pour aider à réguler l’humeur'],
   ['Data Science Competition · Personal Creative Approach Award', '数据科学竞赛 · 个人创意方法奖', 'Compétition de science des données · Prix de l’approche créative personnelle'],
-  ['McGill Data Squad · insurance company data · R · SQL · Python', 'McGill Data Squad · 保险公司数据 · R · SQL · Python', 'McGill Data Squad · données d’une compagnie d’assurance · R · SQL · Python'],
+  ['Hosted by UQAM · with McGill Data Squad · insurance company data · R · SQL · Python', 'UQAM 主办 · 与 McGill Data Squad 合作 · 保险公司数据 · R · SQL · Python', 'Organisé par l’UQAM · avec McGill Data Squad · données d’une compagnie d’assurance · R · SQL · Python'],
   ['SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', 'SeeMap：减少海洋污染、建设可持续城市 · 开源地图', 'SeeMap : réduire la pollution marine et bâtir une ville durable · cartographie open source'],
   ['Probability modelling · problem solving · Linux', '概率建模 · 解题 · Linux', 'Modélisation probabiliste · résolution de problèmes · Linux'],
   ['Certificate', '证书', 'Certificat'],

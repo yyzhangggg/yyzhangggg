@@ -143,14 +143,14 @@ export const code = [
 export const academic = {
   education: [
     { name: 'McGill University', meta: 'B.Sc. Computer Science, Minor in Mathematics', year: '2020 – 2025' },
-    { name: 'Marianopolis College', meta: 'Health Science & Pure and Applied Mathematics', year: '2018 – 2019' },
+    { name: 'Marianopolis College', meta: 'Health Science & Pure and Applied Mathematics', year: '2018 – 2020' },
   ],
   research: [
     { name: 'Music Therapy · Lab Research Volunteer', meta: 'Supervised by Prof. Joseph Vybihal, McGill CS · 3-person team · CNN facial emotion classification → AI-generated MIDI music to help regulate mood', year: '' },
   ],
   competitions: [
     { name: 'U&AI Camp 12', meta: 'SeeMap: reduce marine pollution & build a sustainable city · open-source mapping', year: '2022 – 2023', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
-    { name: 'Data Science Competition · Personal Creative Approach Award', meta: 'McGill Data Squad · insurance company data · R · SQL · Python', year: '', href: 'https://github.com/yyzhangggg/yyzhangggg/tree/main/data-analysis/insurance%20textual%20data%20analytics' },
+    { name: 'Data Science Competition · Personal Creative Approach Award', meta: 'Hosted by UQAM · with McGill Data Squad · insurance company data · R · SQL · Python', year: '', href: 'https://github.com/yyzhangggg/yyzhangggg/tree/main/data-analysis/insurance%20textual%20data%20analytics' },
     { name: 'ICPC Contest', meta: 'Probability modelling · problem solving · Linux', year: '2019', href: 'https://www.linkedin.com/in/yanying-zhang/details/projects/' },
   ],
   certificates: [
