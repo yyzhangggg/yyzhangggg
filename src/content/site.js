@@ -19,7 +19,7 @@ export const social = {
   youtube:    { icon: 'fab fa-youtube',     label: 'YouTube',   handle: 'ML management',   href: 'https://www.youtube.com/playlist?list=PLYagk9yzUzrhY7xTVLS5Tm5vgrJXKyDO5' },
 
   // The PDF lives in public/; overwrite that file to update it
-  resume:     { icon: 'fas fa-file-lines',  label: 'Resume', href: '/Yanying_Zhang_Resume.pdf', showLabel: true },
+  resume:     { icon: 'fas fa-file-lines',  label: 'Resume', href: '/Yanying_Zhang_Resume.pdf' },
 
   // photography
   photoIg:    { icon: 'fab fa-instagram',   label: 'Instagram', handle: '@dumpmylibrary',  href: 'https://www.instagram.com/dumpmylibrary/' },
