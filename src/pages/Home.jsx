@@ -12,7 +12,7 @@ const pad = (n) => String(n).padStart(2, '0')
 
 const explore = [
   {
-    to: '/art', title: 'Art', note: 'painting · mixed media', accent: 'cherry',
+    to: '/art', title: 'Art', note: 'painting · mixed media · writing', accent: 'cherry',
     pixels: [
       '..######..',
       '.########.',

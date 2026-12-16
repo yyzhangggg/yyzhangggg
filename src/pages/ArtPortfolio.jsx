@@ -1,6 +1,7 @@
 import { useLanguage } from '../i18n/Language'
 import { useMemo, useState } from 'react'
 import { social } from '../content/site'
+import { asset } from '../utils/assetPath'
 import { leopardTile } from '../utils/leopard'
 import useImageFolder from '../hooks/useImageFolder'
 import Lightbox from '../components/Lightbox'
@@ -24,7 +25,7 @@ export default function ArtPortfolio() {
       {/* Hero */}
       <header className="art-hero">
         <div className="art-hero-card">
-          <p className="art-eyebrow">{t("Portfolio · Painting")}</p>
+          <p className="art-eyebrow">{t("Portfolio · Painting & Writing")}</p>
           <h1>{language === 'en' ? <><span className="art-title-initial">A</span>rt{' '}<span className="art-title-initial">G</span>allery</> : t('Art Gallery')}</h1>
           <p className="art-lede">
             {t("Oil, acrylic, pastel and watercolour. I admire Impressionism and add my own touches to it — rather than replicating real scenes, I prefer to paint dreamlike landscapes.")}
@@ -55,6 +56,15 @@ export default function ArtPortfolio() {
       </section>
 
       <div className="art-strip" aria-hidden="true" />
+
+      {/* Writing: direct download of the original file, no excerpt or summary */}
+      <section className="art-section">
+        <div className="art-section-head">
+          <span className="art-num">02</span>
+          <h2>{t("Creative Writing")}</h2>
+        </div>
+        <a className="art-btn" href={asset('writings/creative-writing.docx')} download>{t("Download .docx")}</a>
+      </section>
 
       <footer className="art-foot">
         <h2>{t("Follow the studio")}</h2>

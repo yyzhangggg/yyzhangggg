@@ -159,6 +159,24 @@
   border-bottom: 3px solid var(--ink);
 }
 
+/* writing */
+.pg .art-btn {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 10px 22px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff !important;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  transition: background 0.2s ease;
+}
+
+.pg .art-btn:hover { background: #90224b; border-color: #90224b; }
+
 /* footer */
 .art-foot {
   margin-top: 72px;
