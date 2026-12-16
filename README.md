@@ -12,7 +12,9 @@ Outside of tech: nature photography, multi-media painting, and creative writing.
 Currently working on: CNN image classifiers, NLP pipelines, full-stack web apps  
 Learning: BERT fine-tuning, MLOps, cloud deployment, system design  
 Open to: ML Engineer / Software Engineer internships and entry-level roles
-**Portfolio:** https://my-website-yanying.vercel.app  
+**
+Portfolio:
+** https://my-website-yanying.vercel.app  
 
 <img src="docs/assets/neko.svg" alt="neko" width="160"/>
 
