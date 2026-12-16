@@ -92,6 +92,7 @@ const messages = [
   ['Link coming soon', '链接即将发布', 'Lien à venir'],
   ['Portfolio · Painting & Writing', '作品集 · 绘画与写作', 'Portfolio · Peinture et écriture'],
   ['Creative Writing', '创意写作', 'Écriture créative'],
+  ['Read', '阅读', 'Lire'],
   ['Download .docx', '下载 .docx', 'Télécharger le .docx'],
   ['Oil, acrylic, pastel and watercolour. I admire Impressionism and add my own touches to it — rather than replicating real scenes, I prefer to paint dreamlike landscapes.', '油画、丙烯、粉彩与水彩。我喜欢印象派，也会融入自己的笔触，画出梦境般的风景。', 'Huile, acrylique, pastel et aquarelle. J’admire l’impressionnisme et y ajoute ma touche personnelle. Je préfère peindre des paysages oniriques à reproduire des scènes réelles.'],
   ['The Wall', '作品墙', 'Le mur des œuvres'],
