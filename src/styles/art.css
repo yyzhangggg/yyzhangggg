@@ -159,97 +159,6 @@
   border-bottom: 3px solid var(--ink);
 }
 
-/* writing */
-.art-writing {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 24px;
-}
-
-.art-card {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 28px;
-  background: #fff;
-  border: 2px solid var(--ink);
-  box-shadow: 8px 8px 0 var(--pink);
-}
-
-.art-card .art-eyebrow { color: var(--pink); }
-
-.pg .art-card h3 {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 26px;
-  line-height: 1.15;
-}
-
-.art-card-setting { font-size: 13px; opacity: 0.65; }
-.art-card-excerpt { font-size: 15px; line-height: 1.6; flex: 1; }
-
-.pg .art-btn {
-  align-self: flex-start;
-  display: inline-block;
-  padding: 10px 22px;
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #fff !important;
-  background: var(--ink);
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  transition: background 0.2s ease;
-}
-
-.pg .art-btn:hover { background: #90224b; border-color: #90224b; }
-
-/* modal */
-.art-modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 10000;
-  display: flex;
-  justify-content: center;
-  padding: 72px 16px 24px;
-  overflow-y: auto;
-  background: rgba(43, 24, 32, 0.6);
-}
-
-.art-modal {
-  position: relative;
-  width: 100%;
-  max-width: 720px;
-  height: max-content;
-  padding: 44px;
-  background: var(--blush);
-  border: 3px solid var(--ink);
-  box-shadow: 12px 12px 0 var(--pink);
-}
-
-.pg .art-modal h2 {
-  margin: 6px 0;
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 1.1;
-}
-
-.art-modal .art-eyebrow { color: var(--pink); }
-.art-modal-setting { opacity: 0.65; margin-bottom: 20px !important; }
-.art-modal-part { margin-bottom: 24px; }
-.pg .art-modal-part h3 { margin-bottom: 10px; font-family: var(--display); font-size: 20px; }
-.pg .art-modal-part p { margin-bottom: 14px; font-size: 16px; line-height: 1.75; }
-
-.pg .art-modal-close {
-  position: absolute;
-  top: 12px;
-  right: 16px;
-  font-size: 30px;
-  line-height: 1;
-}
-
 /* footer */
 .art-foot {
   margin-top: 72px;
@@ -283,5 +192,4 @@
   .art-hero-card { padding: 28px 22px; box-shadow: 8px 8px 0 var(--pink); }
   .art-section { padding: 64px 16px 24px; }
   .art-wall { column-count: 1; }
-  .art-modal { padding: 28px 20px; }
 }

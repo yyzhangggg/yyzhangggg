@@ -97,6 +97,7 @@ export const built = [
     short: 'Architecture Portfolio',
     bugDiary: [
       { q: 'Who\'s allowed to edit this?', a: 'The admin has their own account to upload text and edit images directly on the site. That means every edit has to verify who\'s making it, otherwise anyone could rewrite the page.' },
+      { q: 'One template, how many tenants?', a: 'One portfolio template has to serve many tenants, each on their own subdomain. For that, Vercel has to take over the wildcard, but I only wanted to give it that, and keep everything else safely behind Cloudflare\'s proxy. The catch: the wildcard certificate needs an _acme-challenge key that Vercel keeps to itself, so I can\'t copy it into Cloudflare. The way out: NS records in Cloudflare delegate just one subdomain to Vercel, and every tenant lives under *.sub.domain.' },
     ],
   },
   {
