@@ -525,6 +525,7 @@
 .bug-back {
   overflow-y: auto;
   overflow-wrap: anywhere;
+  white-space: pre-line;
   font-size: 13px;
   color: rgba(244, 242, 238, 0.85);
   background: #1a1416;
